@@ -25,7 +25,7 @@ Thin local `stdio` MCP client for Artsidian's `/api/v1/` REST API.
 claude mcp add artsidian \
   -e ARTSIDIAN_URL="https://artsidian.<tailnet>.ts.net" \
   -e ARTSIDIAN_TOKEN="art_your_token_here" \
-  -- uvx --from git+https://github.com/<owner>/artsidian-mcp artsidian-mcp
+  -- uvx --from git+https://github.com/albertoconnor/artsidian-mcp artsidian-mcp
 ```
 
 ### Claude Desktop
@@ -39,7 +39,7 @@ Add to `claude_desktop_config.json`:
       "command": "uvx",
       "args": [
         "--from",
-        "git+https://github.com/<owner>/artsidian-mcp",
+        "git+https://github.com/albertoconnor/artsidian-mcp",
         "artsidian-mcp"
       ],
       "env": {
